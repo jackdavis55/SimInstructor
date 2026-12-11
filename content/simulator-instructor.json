@@ -1,0 +1,148 @@
+{
+  "title": "What makes an effective simulator instructor?",
+  "standfirst": "Developing the people who develop nuclear control room operators.",
+  "intro": [
+    "A full-scope simulator is one of the most powerful training tools available to a nuclear power station. It provides main control room operators with opportunities to practise, consolidate knowledge, develop teamwork and demonstrate competence in a representative environment.",
+    "But a sophisticated simulator does not, by itself, deliver effective training. Neither does a technically demanding exercise, a comprehensive lesson plan or an experienced operator standing behind the instructor station.",
+    "The quality of learning depends significantly on the person facilitating it: the simulator instructor.",
+    "Being an experienced operator and being an effective instructor are two different competencies. The former provides an essential foundation; the latter requires a distinct set of skills that must be developed, practised and maintained."
+  ],
+  "sections": [
+    {
+      "id": "operating-to-instructing",
+      "title": "From operating the plant to developing the operator",
+      "blocks": [
+        "Simulator instructors occupy a unique position within nuclear operations training. They must combine technical credibility with an understanding of how people learn, think, communicate, make decisions and perform as a team.",
+        "Their role extends beyond presenting information or identifying departures from expected performance. They must help operators understand their own performance, recognise the factors that influence it and develop the capability to perform independently.",
+        "That requires an instructor who can move confidently between teaching, demonstrating, coaching, challenging, observing, facilitating and assessing. Each role has a purpose, and knowing when to adopt it is part of the instructor's professional judgement.",
+        "> The simulator provides the experience. The instructor helps turn that experience into learning."
+      ]
+    },
+    {
+      "id": "start-with-the-learning",
+      "title": "1. Start with the learning, not the exercise",
+      "blocks": [
+        "An effective instructor begins with a clear understanding of what the operators need to learn or demonstrate. The exercise is the means of achieving that objective, not the objective itself.",
+        "A familiarisation session, a targeted skills practice, an integrated crew exercise and a formal assessment all require different instructional approaches. A novice may benefit from demonstration and guided practice; an experienced crew may benefit more from independent performance followed by a facilitated discussion of its decisions and behaviours.",
+        "The instructor should establish the purpose of the session, communicate expectations and select an appropriate level of support. During formal assessment, interaction must remain within approved assessment arrangements.",
+        "The measure of a developmental session is not simply whether the exercise was completed. It is whether meaningful learning occurred and can be applied subsequently."
+      ]
+    },
+    {
+      "id": "challenge-with-purpose",
+      "title": "2. Challenge with purpose",
+      "blocks": [
+        "Good simulator training should challenge operators. However, there is an important distinction between challenging people to develop their competence and trying to catch them out.",
+        "Challenge should be relevant, proportionate and aligned with the learning objectives. Excessive complexity can obscure the very behaviours an instructor is trying to develop. Insufficient challenge can leave important weaknesses unexplored.",
+        "Effective instructors recognise the difference between a trainee who is thinking, one who is progressing through uncertainty and one who is becoming overwhelmed. They adapt their instructional approach accordingly, within the boundaries of the approved exercise.",
+        "The objective is productive learning, not a demonstration of the instructor's superior knowledge."
+      ]
+    },
+    {
+      "id": "ask-questions",
+      "title": "3. Ask questions that reveal thinking",
+      "blocks": [
+        "One of the most valuable skills a simulator instructor can develop is the ability to ask good questions — and listen to the answers.",
+        "It is relatively straightforward to tell an operator what they should have done. It is more demanding to establish what they understood at the time, what information they considered, what assumptions they made and why a particular course of action appeared appropriate to them.",
+        "Consider the difference between asking “Why didn't you communicate?” and “How did you establish that the team understood your intention?” The second question opens up a discussion about shared understanding rather than simply inviting a defensive response.",
+        "Useful questions include:",
+        "- What was your understanding of the situation at that point?\n- What information influenced your judgement?\n- What assumptions were you making, and how did you verify them?\n- How did the team establish a shared understanding of its priorities?\n- What would you do differently next time, and why?",
+        "Effective questioning requires genuine curiosity, appropriate thinking time and a willingness to explore perspectives that may differ from the instructor's own."
+      ]
+    },
+    {
+      "id": "know-when-to-intervene",
+      "title": "4. Know when to intervene — and when not to",
+      "blocks": [
+        "For an instructor with extensive operational experience, the temptation to intervene can be considerable. It can be difficult to watch someone struggle with a task that the instructor knows well.",
+        "Yet intervening too early may remove the opportunity for an operator to recognise a problem, reconsider an assumption or develop an independent solution. Intervening too late may allow confusion or an incorrect practice to become reinforced.",
+        "The skilled instructor selects the least intrusive intervention that meets the learning need, subject to approved intervention and termination criteria. That may mean observing silently, asking a question, offering a focused prompt, pausing for discussion or providing direct coaching.",
+        "The balance changes according to the session's purpose. Guided practice and formal competence assessment should not be treated as interchangeable activities."
+      ]
+    },
+    {
+      "id": "observe-performance",
+      "title": "5. Observe performance, not just outcomes",
+      "blocks": [
+        "A simulator instructor must be able to observe both technical performance and the human factors that influence it. A satisfactory outcome does not necessarily mean the team's reasoning, communication or coordination was effective.",
+        "Situational awareness, decision-making, leadership, followership, workload management, mutual monitoring and constructive challenge all deserve attention alongside technical competence.",
+        "**Help trainees build situational awareness individually and as a crew.** Give them opportunities to practise perceiving relevant cues, comprehending what those cues mean and projecting what may happen next. Ask crew members to share what they are seeing, how they interpret it and what they expect to happen. When interpretations differ or new information emerges, help them check their assumptions and update their shared understanding as needed.",
+        "Observation also requires discipline. What the instructor sees or hears is evidence; what they believe it means is an interpretation that may need to be tested.",
+        "For example, an instructor may observe that a task was allocated without confirmation of understanding. Rather than assuming the supervisor was inattentive, the instructor can explore how the supervisor established that the instruction was understood.",
+        "This distinction supports fairer feedback, more defensible assessment and a deeper understanding of performance. It also helps counter hindsight, outcome and confirmation biases."
+      ]
+    },
+    {
+      "id": "make-the-debrief-count",
+      "title": "6. Make the debrief a learning conversation",
+      "blocks": [
+        "The debrief is not simply an opportunity for the instructor to list everything that went wrong. It is an opportunity to convert experience into learning.",
+        "An effective debrief establishes what happened, explores the reasoning and behaviours that influenced performance, compares those behaviours with expected standards and identifies how learning will be applied in the future.",
+        "A useful technique is advocacy–inquiry: describe an observation, explain why it matters and invite the operator to share their perspective.",
+        "For example:",
+        "> I observed that several team members were working independently without sharing their understanding of the priorities. My concern is that the team may have developed different interpretations. How did you understand the team's priorities at that point?",
+        "The instructor must be prepared to listen, explore and, where necessary, provide clear corrective feedback. Facilitation is not a substitute for technical accuracy or accountability.",
+        "A strong debrief also recognises effective behaviours so that operators understand what they should repeat, not just what they should change."
+      ]
+    },
+    {
+      "id": "set-standards-and-encourage-openness",
+      "title": "7. Create an environment of high standards and openness",
+      "blocks": [
+        "Nuclear simulator training must reinforce the professional standards expected in the main control room. At the same time, developmental training should enable people to acknowledge uncertainty, ask questions, discuss mistakes and receive feedback constructively.",
+        "**Set clear human performance expectations and give crews opportunities to practise them.** In the pre-brief, agree which human performance (HU) tools and practices apply to the exercise and what effective use looks like. Give individuals and crews opportunities to practise behaviours such as confirming that an instruction has been understood, monitoring one another’s work and raising concerns constructively. In the debrief, ask when these practices helped the crew and where using them could have improved performance.",
+        "Psychological safety does not mean lowering standards, avoiding uncomfortable conversations or disregarding assessment requirements. It means creating the conditions in which people can speak openly about performance while remaining accountable for it.",
+        "The instructor's own behaviour is central to this. Respectful challenge, consistent standards, objective feedback and a willingness to acknowledge their own limitations all contribute to a positive nuclear safety culture."
+      ]
+    },
+    {
+      "id": "developing-the-instructor",
+      "title": "Developing the simulator instructor",
+      "blocks": [
+        "If we expect operators to develop their competence through structured training, practical experience, observation and feedback, should we not apply the same principles to the people who train them?",
+        "Technical knowledge and operational experience are essential foundations. But questioning, coaching, observation, facilitation and assessment are skills in their own right. They need deliberate development, opportunities for practice and feedback on actual instructional performance.",
+        "An instructor course alone is unlikely to reveal every development need. Equally, experience alone does not guarantee that effective instructional habits will develop. A blended approach can connect the principles of effective instruction with the realities of the simulator training environment."
+      ]
+    },
+    {
+      "id": "simulator-training-support",
+      "title": "Human Factor — Simulator Training Support",
+      "blocks": [
+        "Human Factor's Simulator Training Support service focuses on the human and instructional dimensions of simulator-based learning, helping organisations develop the people responsible for developing their operators.",
+        "At the heart of this service is our **Simulator Instructor Training programme**, combining online learning, face-to-face training, and on-simulator observation and coaching."
+      ],
+      "modes": [
+        {
+          "title": "Online learning — establish the foundations",
+          "blocks": [
+            "Online training provides a foundation in effective instruction, adult learning, human performance and the principles of simulator-based training. It gives instructors an opportunity to reflect on their existing approach and prepare for practical development."
+          ]
+        },
+        {
+          "title": "Face-to-face training — develop and practise the skills",
+          "blocks": [
+            "Face-to-face training brings instructional principles to life through practical exercises, discussion, role-play and feedback. The emphasis is on developing the skills instructors need when working with operators: effective questioning, purposeful challenge, intervention, observation, coaching and debriefing."
+          ]
+        },
+        {
+          "title": "On-simulator observation and coaching — apply the learning",
+          "blocks": [
+            "The third element brings development into the simulator environment itself. Observing instructors as they work provides an opportunity to explore how instructional principles translate into practice, identify strengths and development opportunities, and provide targeted coaching.",
+            "This is where the programme can move beyond understanding what effective instruction looks like towards developing the ability to demonstrate it consistently."
+          ]
+        }
+      ],
+      "summary": "The three elements complement one another: learn the principles, practise the skills, apply them in context and reflect on performance."
+    },
+    {
+      "id": "invest-in-instructors",
+      "title": "Invest in the people behind the simulator",
+      "blocks": [
+        "Simulator instructors have a significant influence on the development of nuclear control room operators. Their questions shape thinking. Their interventions shape learning. Their feedback shapes professional behaviours. Their assessments contribute to confidence in operational competence.",
+        "Developing simulator instructors is therefore more than a training department initiative. It is an investment in the quality of operational learning and the standards that support nuclear safety.",
+        "Human Factor can help you explore how your simulator instructors are developed and supported, and how a blended approach to instructor training could strengthen your simulator training programme."
+      ],
+      "closing": "Discuss your simulator instructor training needs with Human Factor."
+    }
+  ]
+}
